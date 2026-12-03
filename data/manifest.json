@@ -1,0 +1,53 @@
+{
+ "fps": 24,
+ "tiers": [
+  1920,
+  2560
+ ],
+ "shots": [
+  {
+   "id": "s01_drone",
+   "frames": 94
+  },
+  {
+   "id": "s02_window",
+   "frames": 83
+  },
+  {
+   "id": "s03_walk",
+   "frames": 192
+  },
+  {
+   "id": "s04_board",
+   "frames": 35
+  },
+  {
+   "id": "s05_roof",
+   "frames": 94
+  },
+  {
+   "id": "s06_drive",
+   "frames": 190
+  },
+  {
+   "id": "s07_neon",
+   "frames": 50
+  },
+  {
+   "id": "s08_marina",
+   "frames": 154
+  },
+  {
+   "id": "s09_screen",
+   "frames": 37
+  },
+  {
+   "id": "s10_blimp",
+   "frames": 192
+  },
+  {
+   "id": "s11_contact",
+   "frames": 36
+  }
+ ]
+}

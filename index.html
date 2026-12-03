@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shamya Lohitha — Full Stack Developer</title>
+<meta name="description" content="Portfolio of Damisetti Shamya Lohitha, full stack developer. React, Node.js, system design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff3d6'/%3E%3Cstop offset='.5' stop-color='%23ff8a3d'/%3E%3Cstop offset='1' stop-color='%23ff2e88'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%23140822'/%3E%3Ctext x='16' y='26' font-family='Impact,sans-serif' font-size='26' text-anchor='middle' fill='url(%23g)'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="vendor/fonts/bsd-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=24">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div id="loader" aria-live="polite">
+  <div class="ld-mark">
+    <div class="tag ld-kick">Damisetti Shamya</div>
+    <h1 class="chrome shine ld-word"><span class="ln">LOHITHA</span></h1>
+  </div>
+  <div class="ld-bar"><i></i></div>
+  <div class="ld-row"><span class="tag">Loading the city</span><span class="tag" id="ld-pct">0%</span></div>
+</div>
+
+<!-- ============ STAGE: footage + in-world LED / neon surfaces ============ -->
+<div id="stage">
+  <canvas id="film"></canvas>
+
+  <!-- About — the rooftop billboard is a live LED ad -->
+  <div class="surf led about" data-shot="s04_board" data-surf="board" data-ref="30" data-from="s04a:0" data-to="s04b:1" data-in="0" data-out="0">
+    <div class="led-bg"><i></i><i></i><i></i></div>
+    <div class="led-in">
+      <div class="rv led-kick" style="--d:.12"><span class="dot"></span>Hello, I'm</div>
+      <div class="rv led-name" style="--d:.18">LOHITHA</div>
+      <p class="rv led-copy" style="--d:.3">Full stack developer building scalable apps with React, Node.js and modern backends — strong in APIs, system design and problem solving.</p>
+      <div class="rv led-stats" style="--d:.42">
+        <div><b>9.07</b><span>CGPA</span></div>
+        <div><b>B.TECH</b><span>Data Science · 2027</span></div>
+        <div><b>ACET</b><span>Aditya College of Engg. &amp; Tech.</span></div>
+      </div>
+    </div>
+    <div class="led-ticker"><div><span>FULL STACK DEVELOPER ✦ REACT ✦ NODE.JS ✦ API DESIGN ✦ SYSTEM DESIGN ✦ PROBLEM SOLVER ✦ </span><span>FULL STACK DEVELOPER ✦ REACT ✦ NODE.JS ✦ API DESIGN ✦ SYSTEM DESIGN ✦ PROBLEM SOLVER ✦ </span></div></div>
+  </div>
+
+  <!-- Skills — highway billboard LED -->
+  <div class="surf led langs" data-shot="s06_drive" data-surf="board" data-ref="0" data-from="s06hold:0" data-to="s06hold:1" data-in="0" data-out="0">
+    <div class="led-bg"><i></i><i></i><i></i></div>
+    <div class="led-in">
+      <div class="rv led-kick" style="--d:.2"><span class="dot"></span>Fluent in</div>
+      <div class="rv lang-grid" style="--d:.3">
+        <span>C++</span><span>JAVA</span><span>PYTHON</span><span>JAVASCRIPT</span><span>SQL</span>
+      </div>
+    </div>
+    <div class="led-ticker"><div><span>DATA STRUCTURES ✦ ALGORITHMS ✦ OOP ✦ SYSTEM DESIGN ✦ API DESIGN ✦ AI / ML ✦ DATA SCIENCE ✦ </span><span>DATA STRUCTURES ✦ ALGORITHMS ✦ OOP ✦ SYSTEM DESIGN ✦ API DESIGN ✦ AI / ML ✦ DATA SCIENCE ✦ </span></div></div>
+  </div>
+
+  <!-- Skills — neon storefront signs: the category in tube lettering, the stack lit underneath, all inside the sign -->
+  <div class="surf neon pink" data-shot="s07_neon" data-surf="pink" data-ref="26" data-from="s07b:.02" data-to="s07b:1"><div class="rv nt" style="--d:.05">FRONTEND</div><div class="rv nl" style="--d:.2">React · React Native · HTML · CSS · Tailwind</div></div>
+  <div class="surf neon cyan" data-shot="s07_neon" data-surf="cyan" data-ref="26" data-from="s07b:.08" data-to="s07b:1"><div class="rv nt" style="--d:.05">BACKEND</div><div class="rv nl" style="--d:.2">Node.js · Express · Spring Boot · REST APIs</div></div>
+  <div class="surf neon purple" data-shot="s07_neon" data-surf="purple" data-ref="26" data-from="s07b:.14" data-to="s07b:1"><div class="rv nt" style="--d:.05">DATA + TOOLS</div><div class="rv nl" style="--d:.2">MongoDB · PostgreSQL · MySQL · Redis · Docker · Git · JWT</div></div>
+
+  <!-- Projects — the drive-in screen plays three features -->
+  <div class="surf led cinema" data-shot="s09_screen" data-surf="screen" data-ref="36" data-from="s09a:0" data-to="s09b:1" data-in="0" data-out="0">
+    <div class="led-bg"><i></i><i></i><i></i></div>
+    <div class="slide p1" data-range="0,.34">
+      <div class="rv now" style="--d:.04"><span class="dot"></span>Now showing<b>01 / 03</b></div>
+      <h3 class="rv feat" style="--d:.12">PolicyGuard <em>AI</em></h3>
+      <p class="rv feat-copy" style="--d:.24">Reads privacy policies and legal contracts across web, desktop and mobile — risk detection, privacy alerts and an AI risk score.</p>
+      <ul class="rv tags" style="--d:.34"><li>React</li><li>React Native</li><li>Electron</li><li>Node · Express</li><li>MongoDB Atlas</li><li>OpenAI API</li><li>Docker</li></ul>
+    </div>
+    <div class="slide p2" data-range=".33,.67">
+      <div class="rv now" style="--d:.04"><span class="dot"></span>Now showing<b>02 / 03</b></div>
+      <h3 class="rv feat" style="--d:.12">Release Risk <em>Heatmap</em></h3>
+      <p class="rv feat-copy" style="--d:.24">Full-stack ML platform that ranks software releases by risk with a Random Forest, plus a live heatmap across teams and modules.</p>
+      <ul class="rv tags" style="--d:.34"><li>React · TS</li><li>FastAPI</li><li>scikit-learn</li><li>Node · Express</li><li>PostgreSQL</li><li>JWT</li></ul>
+    </div>
+    <div class="slide p3" data-range=".66,1" data-hold-end>
+      <div class="rv now" style="--d:.04"><span class="dot"></span>Now showing<b>03 / 03</b></div>
+      <h3 class="rv feat" style="--d:.12">Star<em>Closet</em></h3>
+      <p class="rv feat-copy" style="--d:.24">Myntra Bharat AI — head-to-toe outfits from your taste, the occasion and your budget, styled by conversational AI personas.</p>
+      <ul class="rv tags" style="--d:.34"><li>React · TS</li><li>Framer Motion</li><li>Go · Gin</li><li>PostgreSQL</li><li>Redis</li><li>LLMs</li></ul>
+    </div>
+  </div>
+
+  <!-- Experience — projected straight onto the blimp's own glowing side panel (text only) -->
+  <div class="surf ink" data-shot="s10_blimp" data-surf="panel" data-ref="150" data-from="s10a:.9" data-to="s10b:1" data-in=".06" data-out="0">
+    <div class="slide" data-range="0,.36">
+      <div class="rv ink-kick" style="--d:.06">Experience · May – Jun 2026</div>
+      <h3 class="rv ink-title" style="--d:.14">Technical Hub</h3>
+      <p class="rv ink-copy" style="--d:.24">Full stack intern — built web and mobile apps with React Native.</p>
+    </div>
+    <div class="slide" data-range=".34,.68">
+      <div class="rv ink-kick" style="--d:.06">Education · 2023 – 2027</div>
+      <h3 class="rv ink-title" style="--d:.14">B.Tech Data Science</h3>
+      <p class="rv ink-copy" style="--d:.24">Aditya College of Engineering &amp; Technology · CGPA 9.07</p>
+    </div>
+    <div class="slide" data-range=".66,1" data-hold-end>
+      <div class="rv ink-kick" style="--d:.06">Certified ×8</div>
+      <ul class="rv ink-certs" style="--d:.14">
+        <li>MongoDB Associate Developer</li><li>Oracle Java Foundations</li>
+        <li>GitHub Foundations</li><li>Google Cloud · Data Analytics</li>
+        <li>Cisco · Python &amp; Data Science</li><li>Cisco · JavaScript 1 &amp; 2</li>
+        <li>CLA · C/C++ Essentials</li><li>Certiport · HTML &amp; CSS</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Contact — words printed straight onto the night billboard (no panel) -->
+  <div class="surf ink end" data-shot="s11_contact" data-surf="board" data-ref="35" data-from="s11:0" data-to="s11:1" data-in=".12" data-out="0">
+    <div class="end-grid">
+      <div class="end-main">
+        <div class="rv end-kick" style="--d:.06">Full stack · open to build</div>
+        <h2 class="rv end-line" style="--d:.12">Built<br><em>different.</em></h2>
+        <div class="rv icons" style="--d:.4">
+          <a href="mailto:damisettilohitha@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M2.5 6.2A2.2 2.2 0 0 1 4.7 4h14.6a2.2 2.2 0 0 1 2.2 2.2v.3l-9.5 6.1-9.5-6.1zm0 2.7 9.06 5.82a.8.8 0 0 0 .88 0L21.5 8.9v8.9a2.2 2.2 0 0 1-2.2 2.2H4.7a2.2 2.2 0 0 1-2.2-2.2z"/></svg><span>Email</span></a>
+          <a href="https://github.com/lohithadamisetti123" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.7c-2.65.58-3.2-1.13-3.2-1.13-.44-1.1-1.06-1.4-1.06-1.4-.87-.6.06-.58.06-.58.96.07 1.47.98 1.47.98.85 1.46 2.24 1.04 2.78.8.09-.62.33-1.04.6-1.28-2.11-.24-4.33-1.06-4.33-4.7 0-1.04.37-1.89.98-2.55-.1-.24-.42-1.21.09-2.52 0 0 .8-.26 2.62.97a9.1 9.1 0 0 1 4.77 0c1.82-1.23 2.62-.97 2.62-.97.52 1.31.19 2.28.1 2.52.6.66.97 1.51.97 2.55 0 3.65-2.22 4.45-4.34 4.69.34.3.65.88.65 1.78v2.64c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.5z"/></svg><span>GitHub</span></a>
+          <a id="linkedin" href="https://www.linkedin.com/search/results/people/?keywords=lohitha%20damisetti" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 2H3.55A1.55 1.55 0 0 0 2 3.55v16.9C2 21.3 2.7 22 3.55 22h16.9c.85 0 1.55-.7 1.55-1.55V3.55C22 2.7 21.3 2 20.45 2zM8.06 18.9H5.1V9.4h2.96zM6.58 8.1a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44zM18.9 18.9h-2.95v-4.62c0-1.1-.02-2.52-1.54-2.52-1.54 0-1.77 1.2-1.77 2.44v4.7H9.68V9.4h2.83v1.3h.04c.4-.75 1.36-1.54 2.8-1.54 3 0 3.55 1.97 3.55 4.530z"/></svg><span>LinkedIn</span></a>
+        </div>
+      </div>
+      <div class="end-side">
+        <p class="rv end-tag" style="--d:.22">Ideas in.<br>Products out.<b>No cap.</b></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SCREEN-SPACE LAYER ============ -->
+<div id="ui">
+  <section class="ov intro" data-from="s01a:0" data-to="s01a:.22" data-in="0">
+    <div class="intro-in">
+      <div class="tag intro-kick">Damisetti Shamya</div>
+      <h1 class="chrome shine intro-word"><span class="ln">LOHITHA</span></h1>
+      <div class="intro-role"><span>Full Stack Developer</span><i></i><span>React</span><i></i><span>Node.js</span><i></i><span>System Design</span></div>
+    </div>
+    <div class="scrollcue tag"><span>Scroll</span><i></i></div>
+  </section>
+
+  <!-- car window: one line per bullet -->
+  <section class="ov hits hits-window" data-sync="s02_window" data-from="s02a:.5" data-to="s02b:1">
+    <div class="hit" data-frame="38"><b>01</b><span>Full stack developer</span></div>
+    <div class="hit" data-frame="44"><b>02</b><span>React · React Native</span></div>
+    <div class="hit" data-frame="50"><b>03</b><span>Node.js · Express</span></div>
+    <div class="hit" data-frame="62"><b>04</b><span>REST APIs · JWT</span></div>
+    <div class="hit" data-frame="69"><b>05</b><span>System design</span></div>
+    <div class="hit big" data-frame="73"><b>06</b><span>Ships end to end.</span></div>
+  </section>
+
+  <section class="ov chapter" data-from="s03:.06" data-to="s03:.55">
+    <h2 class="rv chrome ch-name" style="--d:.0"><span class="ln">About</span></h2>
+    <div class="rv ch-line" style="--d:.1"></div>
+    <div class="rv ch-sub" style="--d:.16">Who's behind the wheel</div>
+  </section>
+
+  <!-- range: one stat per shot -->
+  <section class="ov hits hits-range left" data-sync="s05_roof" data-from="s05a:.5" data-to="s05b:1">
+    <div class="hit stat" data-frame="36"><b>450+</b><span>LeetCode</span></div>
+    <div class="hit stat" data-frame="40"><b>500+</b><span>CodeChef</span></div>
+    <div class="hit stat" data-frame="43"><b>280+</b><span>GeeksforGeeks</span></div>
+    <div class="hit stat" data-frame="46"><b>20+</b><span>HackerRank stars</span></div>
+    <div class="hit stat wide" data-frame="49"><b>#1</b><span>Department topper · Data Science</span></div>
+    <div class="hit stat wide" data-frame="54"><b>TOP 100</b><span>Myntra WeForShe HackerRamp 2026</span></div>
+    <div class="hit stat" data-frame="58"><b>9.07</b><span>CGPA</span></div>
+    <div class="hit stat" data-frame="61"><b>×8</b><span>Certifications</span></div>
+  </section>
+
+  <section class="ov chapter right" data-from="s08:.08" data-to="s08:.58">
+    <h2 class="rv chrome ch-name" style="--d:.0"><span class="ln">Projects</span></h2>
+    <div class="rv ch-line" style="--d:.1"></div>
+    <div class="rv ch-sub" style="--d:.16">Tonight at the waterfront</div>
+  </section>
+
+  <section class="ov chapter" data-from="s10a:.06" data-to="s10a:.5">
+    <h2 class="rv chrome ch-name" style="--d:.0"><span class="ln">Experience</span></h2>
+    <div class="rv ch-line" style="--d:.1"></div>
+    <div class="rv ch-sub" style="--d:.16">Look up</div>
+  </section>
+
+  <footer class="ov foot" data-from="s11:.7" data-to="s11:1" data-out="0">
+    <span class="tag">© 2026 Damisetti Shamya Lohitha</span>
+    <span class="tag dim">AI-generated footage · original branding</span>
+  </footer>
+
+  <a class="hud-brand" href="#" data-jump="0"><span class="script">Lohitha</span></a>
+  <div class="hud-chapter tag" id="hud-name"></div>
+</div>
+
+<div id="vignette"></div>
+<div id="cursor"><i></i></div>
+<div id="scroller"></div>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="js/app.js?v=24"></script>
+</body>
+</html>
